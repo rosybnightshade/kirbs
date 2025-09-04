@@ -1,0 +1,1 @@
+const kirbs = /[kK][iI][rR][bB][yY]/g;
